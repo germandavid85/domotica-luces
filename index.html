@@ -473,9 +473,9 @@ input:focus-visible {
         </header>
         <label class="field">
           <span>Dirección IP o URL base</span>
-          <input id="ipInput" name="ip" type="text" inputmode="url" autocomplete="off" placeholder="192.168.1.100" required>
+          <input id="ipInput" name="ip" type="text" inputmode="url" autocomplete="off" placeholder="192.168.68.57" required>
         </label>
-        <p class="field-help">Ejemplo: 192.168.1.100 o http://192.168.1.100</p>
+        <p class="field-help">Ejemplo: 192.168.68.57 o http://192.168.68.57</p>
         <menu class="dialog-actions">
           <button class="secondary-button" id="cancelSettingsButton" value="cancel" type="button">Cancelar</button>
           <button class="primary-button" value="save" type="submit">Guardar</button>
@@ -506,7 +506,7 @@ const STORAGE_KEYS = {
   mode: "domoticaLuces.mode",
 };
 
-const DEFAULT_PANEL = "http://192.168.1.100";
+const DEFAULT_PANEL = "http://192.168.68.57";
 const IS_ANDROID = /\bAndroid\b/i.test(navigator.userAgent);
 
 const ZONES = [
